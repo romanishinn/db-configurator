@@ -33,3 +33,27 @@
 ## Источники
 - [Главная pergolux.de](https://pergolux.de/), [Pergola Aluminium](https://pergolux.de/collections/pergola-aluminium), [Pergola 4 Pro](https://pergolux.de/products/pergola-pro), [Glasdach](https://pergolux.de/products/pergolux-glasdach), [Wintergarten](https://pergolux.de/products/pergolux-wintergarten), [Screen-Rollo](https://pergolux.de/products/pergolux-motorisiertes-screen-rollo), [Garantie Screen-Rollo](https://pergolux.de/pages/motorisiertes-screen-rollo-garantie), [Pergola 4 Konfigurator AT](https://at.pergolux.de/pages/pergola-4-konfigurator)
 - [Trusted Shops](https://www.trustedshops.de/bewertung/info_XB6C0B9181030E2CA5B26564B012B3A15.html), [Trustpilot DE](https://ca.trustpilot.com/review/pergolux.de), [aroundhome](https://www.aroundhome.de/fachfirmen/firma/pergolux-gmbh), [mydealz](https://www.mydealz.de/deals/pergola-4-pro-3x5m-elektrisch-freistehend-led-ventilator-2862063), [Red Dot](https://www.red-dot.org/de/project/pergolux-series-68094), [iF](https://ifdesign.com/en/winner-ranking/project/pergolux-pergola/582971), [Crunchbase](https://www.crunchbase.com/organization/pergolux), [100-Tage-Test AU](https://pergolux.au/pages/pergolux-100-day-risk-free-trial), [вакансия монтажника PLX](https://jobjump.net/jobs/als-haushandwerker/handwerker-monteur-mwd-pergolux-50000euro-wechselpramie-816a09e9-802e-5c51-983a-b3a33dd6228f)
+
+---
+
+## Проверено по самим страницам (30.11.2026, `pergolux.de`)
+Прямая загрузка с `pergolux.de` заработала; австрийский поддомен `at.pergolux.de` в среде был закрыт, его страницы не прочитаны. Ниже факты с их немецкого сайта (по состоянию на дату чтения).
+
+**Юрлицо:** Pergolux GmbH, Seelbüde 13, 36110 Schlitz; суд Fulda, HRB 8398; управляющий Johannes Lauchenauer (по Impressum). Это уточняет прежнее предположение о Фульде: адрес в Impressum в Шлиц близ Фульды.
+
+**Монтаж (Германия).** По умолчанию самостоятельная сборка с пошаговой инструкцией в смартфоне. Платная установка через PLX Montage GmbH, страница называется «Deutschlandweiter Montageservice»: планирование, фундаменты, материалы и сборка, фиксированный контакт; цена по запросу. Для Австрии и Хорватии на немецком сайте нет страницы про монтаж.
+
+**Гарантия:** заявлено 10–11 лет на конструкцию, 5 на подвижные части, 2 на электрику и аксессуары, но страница гарантии прямо пишет, что она **действует ТОЛЬКО в Германии**, только для первого покупателя, не передаётся, активируется чеком в течение 30 дней; монтаж запчастей и работу не оплачивают; ошибки установки не покрываются, кроме работ PLX; фундамент 40×40×85 см. Заказы до 10.06.2025 не охвачены. Следствие: **австрийский или хорватский покупатель не получает заявленные 10 лет** (в рекламе «до 11 лет» это не оговорено на главной).
+
+**Страны:** домены `.de`, `at.pergolux.de` и `pergolux.at`, `.ch` (de/fr/it), `.fr`, `.it`, `.dk`, `.se`, `.no`, `.co.uk`, `.au`, `.cl`, `.com.br`, США (`pergoluxshop.com`). **Хорватского домена и языка нет.** Доставка бесплатна «внутри Германии» от 1 000 €; для других стран условия на немецком сайте не указаны.
+
+**Партнёрская программа (B2B):** набирает садовых и ландшафтных мастеров, архитекторов, монтажные фирмы, солнцезащиту; обязателен документ о ремесле; закупка на специальных условиях без минимального объёма, прямая доставка на объект; заявлен упор на «80 % проектов» стандартных размеров и два цвета (антрацит, белый). Это путь, по которому они могут нарастить монтаж в других странах без своих бригад.
+
+**Оплата:** PayPal, перевод, Klarna до 3 000 €, карты, Apple/Google Pay, рассрочка Alma 3–4 платежа до 15 000 €, счёт Unzer 30 дней до 8 000 €.
+
+**Шоурум:** флагманский шоурум в Лейпциге (открытие 16.11.2026, запись на консультацию); пять экспонатов; одни и те же цены онлайн и на месте.
+
+### Кто монтирует в Австрии и Хорватии (итог)
+- **Германия:** PLX Montage GmbH, по умолчанию сам покупатель.
+- **Австрия и Хорватия:** на немецком сайте механизма нет; PLX назван «deutschlandweit»; австрийские страницы не прочитаны. Скорее всего монтаж делает сам покупатель или независимый мастер, а гарантия на 10 лет в этих странах не действует. Подтвердить можно только страницей `at.pergolux.de` или письмом в их службу.
+- Чтобы покупатель в Вене получил монтаж от Pergolux, ему пришлось бы искать подрядчика сам: это пробел, который закрывает модель D&B (цена + замер + монтаж своими бригадами). Гипотеза.
