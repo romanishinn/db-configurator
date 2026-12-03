@@ -1,4 +1,41 @@
 <script>try{if(!/[?&]pro\b/.test(location.search))document.documentElement.classList.add("boot-cat");}catch(e){}</script>
+<script>
+/* Boot watchdog: the customer screen stays hidden (class boot-cat) until the configurator has drawn its first screen.
+   If something stops it (3D switched off in the browser, a script error), the visitor would see an empty page.
+   After 7 seconds we say so in plain words, with the office phone and the first error text for support. */
+(function(){
+  var err=[];
+  try{
+    addEventListener('error',function(e){ if(err.length<3) err.push(String(e&&e.message||'')); });
+    addEventListener('unhandledrejection',function(e){ if(err.length<3) err.push(String(e&&e.reason&&e.reason.message||e&&e.reason||'')); });
+    setTimeout(function(){
+      var root=document.documentElement;
+      if(!root.classList.contains('boot-cat')) return;
+      var l='de';
+      try{ var q=new URLSearchParams(location.search).get('lang'); var s=JSON.parse(localStorage.getItem('db.lang')||'null'); l=(q||s||(navigator.language||'de').slice(0,2)).toLowerCase(); }catch(x){}
+      var T={
+        de:['Der Konfigurator konnte nicht gestartet werden.','Bitte laden Sie die Seite neu. Hilft das nicht, ist vermutlich 3D (WebGL) in Ihrem Browser ausgeschaltet. Rufen Sie uns gern an:','Technischer Hinweis'],
+        en:['The configurator could not start.','Please reload the page. If that does not help, 3D (WebGL) is probably switched off in your browser. You are welcome to call us:','Technical note'],
+        ru:['Конфигуратор не запустился.','Обновите страницу. Если не поможет, скорее всего в браузере выключен 3D (WebGL). Позвоните нам:','Техническая справка'],
+        hr:['Konfigurator se nije pokrenuo.','Osvježite stranicu. Ako ne pomaže, vjerojatno je 3D (WebGL) isključen u pregledniku. Nazovite nas:','Tehnička napomena'],
+        es:['El configurador no se pudo iniciar.','Recargue la página. Si no ayuda, probablemente 3D (WebGL) esté desactivado en su navegador. Llámenos:','Nota técnica']
+      };
+      var t=T[l]||T.de;
+      var d=document.createElement('div'); d.id='boot-fail'; d.setAttribute('role','alert');
+      d.style.cssText='position:fixed;left:0;top:0;right:0;bottom:0;z-index:99999;background:#f5f6f8;color:#1d2327;font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box';
+      var box=document.createElement('div'); box.style.cssText='max-width:520px';
+      var h=document.createElement('h2'); h.style.cssText='margin:0 0 10px;font-size:22px;line-height:1.25'; h.textContent=t[0];
+      var p=document.createElement('p'); p.style.cssText='margin:0 0 12px'; p.appendChild(document.createTextNode(t[1]+' '));
+      var a=document.createElement('a'); a.href='tel:+436767202149'; a.style.cssText='color:#2f5d46;font-weight:600'; a.textContent='0676 7202149'; p.appendChild(a);
+      box.appendChild(h); box.appendChild(p);
+      if(err.length){ var n=document.createElement('p'); n.style.cssText='margin:0;font-size:12px;color:#6a7074;word-break:break-word'; n.textContent=t[2]+': '+err[0].slice(0,160); box.appendChild(n); }
+      d.appendChild(box); (document.body||root).appendChild(d);
+      // if the page was only slow and starts after all, the message goes away again
+      var iv=setInterval(function(){ if(!root.classList.contains('boot-cat')){ clearInterval(iv); if(d.parentNode) d.parentNode.removeChild(d); } },500);
+    },7000);
+  }catch(e){}
+})();
+</script>
 <title>3D-конфигуратор</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
