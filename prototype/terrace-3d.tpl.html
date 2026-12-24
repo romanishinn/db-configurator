@@ -119,10 +119,16 @@ body.photo-dragging #hotspots { display: none; } /* side "+" buttons step aside 
 #fold-bottom { bottom: 0; left: 50%; width: 52px; height: 18px; margin-left: -26px; border-bottom: 0; border-radius: 8px 8px 0 0; }
 @media (min-width: 761px) { .fold { display: grid; } }
 body:not(.cust).fold-left .app > aside.panel:not(.est) { display: none; }
-body.fold-right .app > aside.panel.est, body.fold-right .app > aside.funnel { display: none; }
+body.fold-right .app > aside.panel.est { display: none; }
 body:not(.cust).fold-left .app { grid-template-columns: minmax(0, 1fr) 300px; }
 body:not(.cust).fold-right .app { grid-template-columns: 300px minmax(0, 1fr); }
-body:not(.cust).fold-left.fold-right .app, body.cust.fold-right .app { grid-template-columns: minmax(0, 1fr); }
+body:not(.cust).fold-left.fold-right .app { grid-template-columns: minmax(0, 1fr); }
+/* the customer panel folds only where the unfold triangle exists: not on the model choice screen (no 3D there), not on phones and upright tablets.
+   Otherwise the remembered "folded" state leaves a blank page with no way back. */
+@media (orientation: landscape) and (min-width: 761px) and (min-height: 561px), (orientation: portrait) and (min-width: 1101px) {
+  body.cust.fold-right:not(.cat-only) .app > aside.funnel { display: none; }
+  body.cust.fold-right:not(.cat-only) .app { grid-template-columns: minmax(0, 1fr); }
+}
 /* folded bottom: the option panels and the notes go, the buttons stay over the 3D without a bar behind them */
 body.fold-bottom .stage .toolbar { position: absolute; left: 0; right: 0; bottom: 8px; background: transparent; border-top: 0; padding: 0 12px; z-index: 3; pointer-events: none; }
 body.fold-bottom .stage .toolbar .tb-row { pointer-events: auto; }
