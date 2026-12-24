@@ -1039,4 +1039,14 @@ delete from public.app_links where key = 'gallery';
 select pg_temp.as_root();
 select pg_temp.check((select count(*) from public.app_links) = 0, 'the superadmin deletes a link');
 
+-- ---------- 0021: what create-invite and accept-invite do directly on tables as service_role ----------
+select pg_temp.as_service();
+insert into public.invites (role, discount_group_id) values ('dealer', (select id from public.discount_groups where code = 'dealer')) returning token, expires_at;
+update public.invites set used_at = now() where used_at is null returning id, role, discount_group_id, org_id, email;
+select max_discount from public.discount_groups limit 1;
+update public.profiles set full_name = full_name where id = :'client';
+select pg_temp.check(pg_temp.fails($q$delete from public.invites$q$, 'permission denied'), 'service_role cannot delete invites');
+select pg_temp.check(pg_temp.fails($q$select 1 from public.leads$q$, 'permission denied'), 'service_role has no direct read of leads');
+select pg_temp.as_root();
+
 select 'access tests passed' as result;
